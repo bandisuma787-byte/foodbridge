@@ -1,0 +1,31 @@
+# Java / Spring Boot / Maven
+backend/target/
+backend/.mvn/
+*.jar
+*.war
+*.class
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.sts4/
+
+# Frontend / Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Environment & Uploads
+.env
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
